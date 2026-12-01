@@ -21,6 +21,7 @@ st.markdown("""
 .block-container {padding-top: 2rem; max-width: 1500px;}
 h1, h2, h3 {letter-spacing: -.025em;}
 [data-testid="stMetric"] {background: #f6f8fc; border: 1px solid #e8edf5; border-radius: 12px; padding: 14px;}
+[data-testid="stMetric"] * {color: #172033 !important;}
 [data-testid="stSidebar"] {border-right: 1px solid #e8edf5;}
 div[data-testid="stForm"] {border: 1px solid #e8edf5; border-radius: 12px;}
 </style>

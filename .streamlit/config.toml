@@ -3,3 +3,6 @@ maxUploadSize = 10
 
 [client]
 showErrorDetails = "none"
+
+[theme]
+base = "light"
